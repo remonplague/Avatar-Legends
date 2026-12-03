@@ -9,6 +9,7 @@ ambientato a Republic City, nell'era di Korra, con storia e personaggi originali
 |---|---|---|
 | `al.css` | Tutta la grafica del forum (notte e giorno) | Codice HTML "in cima", su tutte le pagine |
 | `al-home.css` | Grafica della homepage (benvenuto, bacheca, Quattro Nazioni) | Codice HTML "homepage" |
+| `al-boot.js` | Avvio: dati salvati, tema giorno/notte, ingresso riservato | Codice HTML "in cima", per primo |
 | `al.js` | Impostazioni, motore della skin e funzioni del forum | Codice HTML "in cima", su tutte le pagine |
 | `forumfree/` | Il codice da incollare nei riquadri di ForumFree | — |
 

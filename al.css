@@ -1745,11 +1745,11 @@ body:not(#board) .container>.header .wg-tagline{display:none}
 .board .mback_center::before{content:attr(data-k); position:absolute; top:24px; left:50%; z-index:1; width:58px; height:58px; margin-left:-29px; display:flex; align-items:center; justify-content:center; border-radius:50%; background:var(--gold); box-shadow:0 0 0 5px var(--panel), 0 0 0 6px rgba(var(--acc-rgb),.5); font:400 32px/1 var(--f-glyph); color:var(--on-acc)}
 .board .mback_center:not([data-k])::before{content:'\548C'}
 .board .mtitle{position:static!important; z-index:1; display:block!important; margin:0!important; padding:0!important; text-align:center!important; font:400 30px/1.1 var(--f-display)!important; letter-spacing:.16em!important; text-transform:uppercase!important; color:var(--text-strong)!important; background:none!important; box-shadow:none!important; clip-path:none!important}
-.board .mtitle::before{content:attr(data-ghost); position:absolute; z-index:0; left:50%; top:54%; transform:translate(-50%,-50%); font:400 112px/1 var(--f-display); letter-spacing:.06em; text-transform:uppercase; white-space:nowrap; color:transparent; -webkit-text-stroke:1px rgba(var(--ink-rgb),.075); pointer-events:none}
+.board .mtitle::before{content:attr(data-ghost); position:absolute; z-index:0; left:50%; top:54%; transform:translate(-50%,-50%); font:400 96px/1 var(--f-display); letter-spacing:.04em; text-transform:uppercase; white-space:nowrap; color:transparent; -webkit-text-stroke:1px rgba(var(--ink-rgb),.075); pointer-events:none}
 .board .mtitle::after{content:attr(data-kick); display:block; margin-top:10px; font:500 10px/1 var(--f-text); letter-spacing:.46em; text-transform:uppercase; color:var(--gold-text)}
 .board .mtitle a{color:inherit!important}
 .board .mainbg{padding:4px 26px 0!important; background:transparent!important; border:0!important}
-.board .big_list{display:flex!important; flex-wrap:wrap; gap:16px; margin:0; padding:0; list-style:none; background:transparent!important; border:0!important}
+.board .big_list{display:flex!important; flex-wrap:wrap; gap:16px!important; margin:0; padding:0; list-style:none; background:transparent!important; border:0!important}
 #forum .container>.board .mback_center{height:150px}
 #forum .container>.board .mtitle{font-size:24px!important}
 #forum .container>.board .mtitle::before{font-size:80px}
@@ -1762,7 +1762,7 @@ body:not(#board) .container>.header .wg-tagline{display:none}
 }
 
 /* ---------- schede delle sezioni (stile "luoghi") ---------- */
-.board .big_list>li.wg-card{--band:color-mix(in srgb, var(--acc, var(--gold)) 64%, var(--band-ink)); position:relative; flex:1 1 calc(33.333% - 11px); min-width:250px; display:flex!important; flex-direction:column; margin:0!important; padding:0!important; background:var(--panel2)!important; border:0!important; overflow:hidden; text-align:left;
+.board .big_list>li.wg-card{--band:color-mix(in srgb, var(--acc, var(--gold)) 64%, var(--band-ink)); position:relative; flex:1 1 calc((100% - 32px) / 3); min-width:250px; display:flex!important; flex-direction:column; margin:0!important; padding:0!important; background:var(--band)!important; border:0!important; overflow:hidden; text-align:left;
  clip-path:polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); transition:transform .25s ease}
 .board .big_list>li.wg-card:hover{transform:translateY(-3px)}
 .board .big_list>li.wg-card::before{content:''; order:0; display:block; height:108px; flex:0 0 auto;

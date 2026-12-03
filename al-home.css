@@ -125,7 +125,7 @@
    ===================================================================== */
 .al-board{position:relative; display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 1fr); gap:0; margin:30px 0 0; background:var(--panel);
  clip-path:polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut))}
-.al-board>div{min-width:0; padding:34px 28px 30px}
+.al-board>div{min-width:0; padding:34px 28px 30px; text-align:left}
 .al-board>div+div{border-left:1px solid var(--line)}
 .al-intro{position:relative; overflow:hidden; background:radial-gradient(130% 90% at 0 0, rgba(var(--acc-rgb),.14), transparent 60%)}
 .al-intro::after{content:'\57CE'; position:absolute; right:-14px; bottom:-34px; font:400 210px/1 var(--f-glyph); color:rgba(var(--ink-rgb),.045); pointer-events:none}
@@ -170,7 +170,8 @@
 .al-core-meta{display:block; margin:6px 0 0; font:500 9.5px/1.5 var(--f-text); letter-spacing:.22em; text-transform:uppercase; color:var(--vc, var(--gold-text))}
 .al-core-quote{margin:12px 0 0; font:italic 500 17px/1.4 var(--f-quote); color:var(--soft)}
 .al-core-desc{margin:10px 0 0; font:400 15px/1.5 var(--f-quote); color:var(--muted)}
-.al-core-locs{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:12px 0 0}
+.al-core:has(.al-core-feed) .al-core-desc{display:none}
+.al-core-locs{display:none; flex-wrap:wrap; justify-content:center; gap:6px; margin:12px 0 0}
 .al-core-locs a{padding:5px 10px; border:1px solid var(--line3); font:500 9px/1 var(--f-text); letter-spacing:.16em; text-transform:uppercase; color:var(--text)!important}
 .al-core-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:16px 0 0; padding:12px 0 0; border-top:1px solid var(--line2); font:500 10px/1.4 var(--f-text); letter-spacing:.08em; color:var(--dim); text-align:left}
 .al-core-go{flex:0 0 auto; padding:8px 14px; background:var(--vc, var(--gold)); font:600 9.5px/1 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:#FFF8F0!important}

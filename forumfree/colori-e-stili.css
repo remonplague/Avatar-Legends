@@ -1,0 +1,3 @@
+/* Avatar Legends: la grafica completa arriva da GitHub (file al.css). Qui resta solo una base di emergenza. */
+:root {--page: #0C0B0A; --frame: #100F0E; --panel: #151312; --panel2: #191715; --panel3: #1E1B19; --tile: #252220; --head: #0E0D0C; --line: #25211F; --line2: #2E2A27; --line3: #433C37; --text: #E2DBCF; --text-strong: #F6F0E6; --soft: #CEC6B8; --muted: #A79E90; --dim: #8A8276; --faint: #6F685E; --gold: #C8473A; --gold-text: #E4705F; --red: #C8473A; --radius: 4px; --f-display:'Marcellus', Georgia, serif; --f-text:'Jost', 'Segoe UI', Arial, sans-serif; --f-quote:'Cormorant Garamond', Georgia, serif}
+html body {font: 14px/1.6 var(--f-text); color:var(--text); background:var(--page); background-image:none}

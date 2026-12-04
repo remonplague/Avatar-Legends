@@ -93,5 +93,12 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   piu' nulla da solo: si aggiorna solo con il pulsante Aggiorna (leggere le
   discussioni conta come visita). Filtro Tutte / Tocca a me; ogni giocata compare una
   sola volta; ordine dei turni con i nomi su ogni giocata.
+- **v18**: il calendario legge tutto dall'API di ForumFree (api.php) invece di
+  aprire le pagine: le visite delle discussioni non cambiano piu'. Le discussioni che
+  non hai ancora letto non vengono toccate, cosi' il segno "nuovo" resta. Torna la
+  scheda di prima (ritratti, "Tocca a", scadenza), con gli eventi in alto e le altre
+  giocate sotto; i ritratti sono in ordine di turno. Anche ritratti e nomi dei
+  personaggi si leggono dall'API (le schede non ricevono visite). Utenti collegati
+  rifatto: una scheda per persona con ritratto, personaggio, dove si trova e da quanto.
 
 Codice di Skylark. Tutti i diritti riservati.

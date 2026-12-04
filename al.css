@@ -2353,17 +2353,46 @@ ul.nav .av-ev-when{display:none}
 .av-cal-go{display:inline-block; margin:12px 0 0; padding:9px 16px; border:0; border-radius:3px; background:var(--gold); color:var(--on-acc); font:600 9.5px/1 var(--f-text); font-style:normal; letter-spacing:.18em; text-transform:uppercase; cursor:pointer}
 .av-cal-go:hover{filter:brightness(1.1)}
 
-/* v17: ordine dei turni su ogni giocata */
-.av-cal-g-pp{align-self:center}
-.av-cal-g-bot{flex-wrap:wrap; justify-content:flex-start; gap:8px 12px}
-.av-cal-ok{flex:0 0 auto; font:500 9px/1.3 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:var(--dim)}
-.av-cal-ord{display:flex; flex-wrap:wrap; align-items:center; gap:5px 4px; min-width:0}
-.av-cal-o{display:inline-flex; align-items:center; gap:6px; padding:2px 9px 2px 2px; border:1px solid var(--line2); border-radius:14px; background:var(--panel); font:500 12px/1.2 var(--f-text); color:var(--soft)}
-.av-cal-o .av-cal-av{width:22px; height:22px; border-width:0}
-.av-cal-o b{font-weight:500; color:var(--soft)}
-.av-cal-o em{margin-left:2px; font:600 8.5px/1 var(--f-text); font-style:normal; letter-spacing:.14em; text-transform:uppercase; color:var(--st)}
-.av-cal-o.is-cur{border-color:color-mix(in srgb, var(--st) 70%, transparent); background:color-mix(in srgb, var(--st) 12%, var(--panel))}
-.av-cal-o.is-cur b{font-weight:600; color:var(--text-strong)}
-.av-cal-o.is-cur.is-mine em{color:var(--gold-text)}
-.av-cal-o.av-cal-more{padding:4px 9px}
-.av-cal-arr{font-style:normal; color:var(--dim); font-size:13px}
+/* v18: calendario, ritratti in ordine di turno (il primo e' chi deve rispondere) */
+.av-cal-g-pp .av-cal-av{position:relative}
+.av-cal-g-pp .av-cal-av.is-cur{z-index:1; border-color:var(--st)}
+.av-cal-g.is-me .av-cal-g-pp .av-cal-av.is-cur{border-color:var(--gold)}
+
+/* v18: Utenti collegati, una scheda per persona */
+#online .online .big_list.av-on-list{display:grid; grid-template-columns:repeat(auto-fill, minmax(310px, 1fr)); gap:10px; margin:0; padding:0}
+#online .big_list>li.av-on-li{display:block!important; float:none!important; width:auto!important; min-height:0!important; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; background:none!important; box-shadow:none!important}
+#online .big_list>li.av-on-li>:not(.av-on-card){display:none!important}
+.av-on-card{--gc:var(--line3); position:relative; display:grid; grid-template-columns:56px minmax(0, 1fr) auto; grid-template-areas:"pic id mp" "act act act" "dev dev dev"; gap:12px 14px; height:100%; box-sizing:border-box; padding:14px 16px 13px 18px; overflow:hidden; border:1px solid var(--line); border-radius:4px; background:linear-gradient(90deg, color-mix(in srgb, var(--gc) 9%, transparent), transparent 55%), var(--panel2); transition:border-color .15s}
+.av-on-card::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--gc)}
+.av-on-card:hover{border-color:var(--line3)}
+.av-on-card.av-on-gruppo1{--gc:var(--red)}
+.av-on-card.av-on-gruppo2{--gc:var(--gold)}
+.av-on-card.av-on-gruppo3{--gc:var(--muted)}
+.av-on-card.is-me{border-color:rgba(var(--acc-rgb), .45)}
+.av-on-pic{grid-area:pic; display:grid; place-items:center; width:56px; height:56px; overflow:hidden; border:2px solid var(--gc); border-radius:50%; background:var(--panel3); font:400 22px/1 var(--f-display); color:var(--muted)!important; text-decoration:none!important}
+.av-on-pic img{display:block; width:100%; height:100%; object-fit:cover; filter:none!important}
+.av-on-pic.av-on-guest{border-style:dashed; font-size:24px; color:var(--dim)!important}
+.av-on-id{grid-area:id; align-self:center; min-width:0}
+.av-on-name{display:block; overflow:hidden; font:400 19px/1.2 var(--f-display)!important; color:var(--text-strong)!important; text-decoration:none!important; text-overflow:ellipsis; white-space:nowrap}
+a.av-on-name:hover{color:var(--gold-text)!important}
+.av-on-sub{display:flex; flex-wrap:wrap; align-items:center; gap:4px 9px; margin-top:5px}
+.av-on-g{padding:2px 7px; border:1px solid color-mix(in srgb, var(--gc) 70%, transparent); border-radius:2px; font:600 8.5px/1.4 var(--f-text); font-style:normal; letter-spacing:.16em; text-transform:uppercase; color:var(--gc)}
+.av-on-card.av-on-gruppo2 .av-on-g{color:var(--gold-text)}
+.av-on-pl{font:400 12px/1.3 var(--f-text); color:var(--muted)}
+.av-on-pl:empty{display:none}
+.av-on-mp{grid-area:mp; align-self:start; display:grid; place-items:center; width:34px; height:34px; border:1px solid var(--line3); border-radius:50%; color:var(--muted)!important; transition:border-color .15s, color .15s}
+.av-on-mp svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.av-on-mp:hover, .av-on-mp:focus-visible{border-color:var(--gold); color:var(--gold-text)!important; outline:none}
+.av-on-act{grid-area:act; display:flex; align-items:baseline; gap:8px; padding-top:10px; border-top:1px solid var(--line); font:400 13px/1.45 var(--f-text); color:var(--soft)}
+.av-on-act svg{flex:0 0 auto; align-self:center; width:13px; height:13px; fill:none; stroke:var(--dim); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.av-on-doing{flex:1 1 auto; min-width:0}
+.av-on-doing a{color:var(--gold-text)!important; font-weight:600; text-decoration:none!important}
+.av-on-doing a:hover{text-decoration:underline!important}
+.av-on-act time{flex:0 0 auto; font:500 9.5px/1.4 var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--dim); white-space:nowrap}
+.av-on-dev{grid-area:dev; margin-top:-5px; font:500 9px/1.3 var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--faint)}
+.av-on-head{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 16px; margin:0 0 12px}
+.av-on-count{margin:0; font:500 10px/1.4 var(--f-text); letter-spacing:.18em; text-transform:uppercase; color:var(--dim)}
+.av-on-count b{font-size:13px; letter-spacing:.04em; color:var(--text-strong)}
+#online .av-on-head .title.bottom{margin:0!important; padding:4px 4px 4px 14px!important; border-radius:22px!important}
+#online .av-on-head .title.bottom .forminput{height:28px}
+@media (max-width: 560px){.av-on-card{grid-template-columns:46px minmax(0, 1fr) auto} .av-on-pic{width:46px; height:46px}}

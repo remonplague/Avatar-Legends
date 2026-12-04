@@ -84,5 +84,9 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   comincia per [Evento] (date facoltative nel titolo, es. "(12/12 - 20/12)").
 - **v15**: il calendario trova le giocate anche nelle sezioni protette (ForumFree
   non ne mostra l'ultima data: si usa il numero di discussioni e risposte).
+- **v16**: le giocate [Evento] hanno l'etichetta dorata e le date leggibili negli
+  elenchi, nell'intestazione e nel percorso; il calendario si aggiorna ogni 2 minuti
+  (piu' il pulsante Aggiorna) e legge il topic Assenze (t=81305950), ignorando il
+  primo messaggio e quelli che non parlano di un'assenza.
 
 Codice di Skylark. Tutti i diritti riservati.

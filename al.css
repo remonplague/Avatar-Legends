@@ -2328,3 +2328,19 @@ html body .wg-topbar ul.left>li.al-tt-li:not(.av-x):has(+li.al-cal-li){margin-ri
 .av-cal-none{margin:0; padding:20px; border:1px dashed var(--line3); border-radius:3px; text-align:center; font:400 14px/1.5 var(--f-quote); font-style:italic; color:var(--muted)}
 @media (max-width: 880px){.av-cal-body{grid-template-columns:1fr; max-height:none} .av-cal-mon{border-right:0; border-bottom:1px solid var(--line2)} .av-cal-d{min-height:46px; padding:6px}}
 @media (prefers-reduced-motion: reduce){.av-cal-g, .av-cal-d{transition:none}}
+
+/* v16: calendario, pulsante Aggiorna */
+.av-cal-rf{display:grid; place-items:center; flex:0 0 auto; width:34px; height:34px; margin-left:12px; padding:0; border:1px solid var(--line3); border-radius:50%; background:transparent; color:var(--muted); cursor:pointer; transition:border-color .15s, color .15s}
+.av-cal-rf svg{width:15px; height:15px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.av-cal-rf:hover, .av-cal-rf:focus-visible{border-color:var(--gold); color:var(--gold-text); outline:none}
+.av-pop-cal .av-pop-x{margin-left:8px}
+/* v16: eventi evidenziati negli elenchi, nell'intestazione della discussione e nel percorso */
+.av-ev-chip{display:inline-block; margin:0 8px 0 0; padding:2px 7px; border-radius:2px; background:#C9A04A; color:#1A140A!important; font:600 9px/1.45 var(--f-text)!important; font-style:normal!important; letter-spacing:.16em!important; text-transform:uppercase; vertical-align:2px; text-shadow:none!important}
+.av-ev-when{display:inline-block; margin-left:10px; font:500 9.5px/1.4 var(--f-text)!important; letter-spacing:.14em!important; text-transform:uppercase; color:#C9A04A!important; white-space:nowrap; vertical-align:2px}
+.big_list>li.wg-trow.av-ev-row{border-left-color:#C9A04A!important; background:linear-gradient(90deg, rgba(201,160,74,.11), transparent 45%), var(--panel)!important; box-shadow:inset 3px 0 0 #C9A04A}
+.big_list>li.wg-trow.av-ev-row .aa>*{border-color:rgba(201,160,74,.6)!important; color:#C9A04A!important}
+.av-thead.av-thead-ev .al-topic-kick .av-ev-chip{margin:0 0 0 12px; vertical-align:middle}
+.av-thead.av-thead-ev .av-ev-when{display:block; margin:12px 0 0; font-size:10.5px!important; letter-spacing:.3em!important; text-align:center}
+.av-thead.av-thead-ev .mback_center{background:radial-gradient(ellipse 50% 120% at 50% 0, rgba(201,160,74,.14), transparent 70%)!important}
+ul.nav .av-ev-chip{padding:1px 6px; font-size:8px!important; vertical-align:1px}
+ul.nav .av-ev-when{display:none}

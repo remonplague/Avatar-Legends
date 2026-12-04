@@ -76,5 +76,11 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v13**: lettura dei messaggi privati come una lettera (mittente con avatar in
   testa, data e Rispondi in evidenza, testo a tutta larghezza); la pagina non si
   allarga piu' quando un menu a comparsa blocca lo scorrimento.
+- **v14**: Calendario delle giocate (icona accanto a Tocca a te, oppure #calendario
+  nell'indirizzo): mese con le scadenze dei turni, gli eventi e le assenze; elenco
+  delle giocate in corso con luogo, partecipanti, a chi tocca e quanto manca.
+  Ogni turno dura 7 giorni (turnDays); le assenze scritte nel topic indicato in
+  absenceTopic fermano il conteggio. Gli eventi sono le giocate con il titolo che
+  comincia per [Evento] (date facoltative nel titolo, es. "(12/12 - 20/12)").
 
 Codice di Skylark. Tutti i diritti riservati.

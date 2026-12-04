@@ -2359,17 +2359,19 @@ ul.nav .av-ev-when{display:none}
 .av-cal-g.is-me .av-cal-g-pp .av-cal-av.is-cur{border-color:var(--gold)}
 
 /* v18: Utenti collegati, una scheda per persona */
+#online .online .title.top{display:none!important}
 #online .online .big_list.av-on-list{display:grid; grid-template-columns:repeat(auto-fill, minmax(310px, 1fr)); gap:10px; margin:0; padding:0}
 #online .big_list>li.av-on-li{display:block!important; float:none!important; width:auto!important; min-height:0!important; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; background:none!important; box-shadow:none!important}
 #online .big_list>li.av-on-li>:not(.av-on-card){display:none!important}
-.av-on-card{--gc:var(--line3); position:relative; display:grid; grid-template-columns:56px minmax(0, 1fr) auto; grid-template-areas:"pic id mp" "act act act" "dev dev dev"; gap:12px 14px; height:100%; box-sizing:border-box; padding:14px 16px 13px 18px; overflow:hidden; border:1px solid var(--line); border-radius:4px; background:linear-gradient(90deg, color-mix(in srgb, var(--gc) 9%, transparent), transparent 55%), var(--panel2); transition:border-color .15s}
+.av-on-card{--gc:var(--line3); position:relative; display:grid; justify-items:stretch; text-align:left; grid-template-columns:56px minmax(0, 1fr) auto; grid-template-areas:"pic id mp" "act act act" "dev dev dev"; gap:12px 14px; height:100%; box-sizing:border-box; padding:14px 16px 13px 18px; overflow:hidden; border:1px solid var(--line); border-radius:4px; background:linear-gradient(90deg, color-mix(in srgb, var(--gc) 9%, transparent), transparent 55%), var(--panel2); transition:border-color .15s}
+.av-on-card>*{margin-left:0!important; margin-right:0!important}
 .av-on-card::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--gc)}
 .av-on-card:hover{border-color:var(--line3)}
 .av-on-card.av-on-gruppo1{--gc:var(--red)}
-.av-on-card.av-on-gruppo2{--gc:var(--gold)}
+.av-on-card.av-on-gruppo2{--gc:#B0894A}
 .av-on-card.av-on-gruppo3{--gc:var(--muted)}
 .av-on-card.is-me{border-color:rgba(var(--acc-rgb), .45)}
-.av-on-pic{grid-area:pic; display:grid; place-items:center; width:56px; height:56px; overflow:hidden; border:2px solid var(--gc); border-radius:50%; background:var(--panel3); font:400 22px/1 var(--f-display); color:var(--muted)!important; text-decoration:none!important}
+.av-on-pic{grid-area:pic; display:grid; place-items:center; box-sizing:border-box; width:56px; height:56px; overflow:hidden; border:2px solid var(--gc); border-radius:50%; background:var(--panel3); font:400 22px/1 var(--f-display); color:var(--muted)!important; text-decoration:none!important}
 .av-on-pic img{display:block; width:100%; height:100%; object-fit:cover; filter:none!important}
 .av-on-pic.av-on-guest{border-style:dashed; font-size:24px; color:var(--dim)!important}
 .av-on-id{grid-area:id; align-self:center; min-width:0}
@@ -2377,7 +2379,7 @@ ul.nav .av-ev-when{display:none}
 a.av-on-name:hover{color:var(--gold-text)!important}
 .av-on-sub{display:flex; flex-wrap:wrap; align-items:center; gap:4px 9px; margin-top:5px}
 .av-on-g{padding:2px 7px; border:1px solid color-mix(in srgb, var(--gc) 70%, transparent); border-radius:2px; font:600 8.5px/1.4 var(--f-text); font-style:normal; letter-spacing:.16em; text-transform:uppercase; color:var(--gc)}
-.av-on-card.av-on-gruppo2 .av-on-g{color:var(--gold-text)}
+.av-on-card.av-on-gruppo2 .av-on-g{color:#C9A46A}
 .av-on-pl{font:400 12px/1.3 var(--f-text); color:var(--muted)}
 .av-on-pl:empty{display:none}
 .av-on-mp{grid-area:mp; align-self:start; display:grid; place-items:center; width:34px; height:34px; border:1px solid var(--line3); border-radius:50%; color:var(--muted)!important; transition:border-color .15s, color .15s}
@@ -2396,3 +2398,33 @@ a.av-on-name:hover{color:var(--gold-text)!important}
 #online .av-on-head .title.bottom{margin:0!important; padding:4px 4px 4px 14px!important; border-radius:22px!important}
 #online .av-on-head .title.bottom .forminput{height:28px}
 @media (max-width: 560px){.av-on-card{grid-template-columns:46px minmax(0, 1fr) auto} .av-on-pic{width:46px; height:46px}}
+
+/* v19: tema chiaro */
+/* testata compatta: nel chiaro si vede il sole con i tetti, come in homepage (il titolo scuro resta leggibile) */
+html.wg-light body:not(#board) .container>.header svg.wg-hero-art{top:-80px!important; bottom:auto!important; height:465px!important}
+@media screen and (max-width: 768px){html.wg-light body:not(#board) .container>.header svg.wg-hero-art{top:-105px!important}}
+/* niente ombre nere "a fumetto": nel chiaro diventano ombre morbide */
+html.wg-light :is(body#user h2.mtitle, body#msg h2.mtitle, body#send h2.mtitle, body#msg li.post .nick a, .al3-ac-nick, .al3-pf-name){text-shadow:none!important}
+html.wg-light :is(body#msg li.post .avatar, .al3-ac-pic, .al3-ac-grp, .al3-pf-chip, .al3-pf-pic, .al3-pf-char){box-shadow:0 3px 12px rgba(var(--shade-rgb), .16)!important}
+html.wg-light .al-topic-kick .al-crest{box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 2px 8px rgba(var(--shade-rgb), .15)!important}
+html.wg-light .al3-pf-plate{box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 3px 12px rgba(var(--shade-rgb), .14)!important}
+html.wg-light .al3-pf-plate i{background:rgba(var(--shade-rgb), .08)}
+/* righe alterne piu' leggere */
+html.wg-light .list>*:nth-child(even), html.wg-light table.mainbg tr:nth-child(even){background:color-mix(in srgb, var(--tile) 38%, var(--panel))}
+/* percorso: sfumatura chiara invece della fascia marrone */
+html.wg-light .nav{background:linear-gradient(90deg, var(--tile), rgba(var(--shade-rgb), .06) 50%, rgba(var(--shade-rgb), 0) 88%)}
+/* testata delle sezioni: carta chiara con il colore della sezione */
+html.wg-light .wg-sec-head{background:linear-gradient(90deg, rgba(247,242,232,.95), rgba(247,242,232,.74)), var(--img, radial-gradient(110% 160% at 90% 0, color-mix(in srgb, var(--acc) 24%, transparent), transparent 60%), linear-gradient(var(--panel2), var(--panel3))) center / cover no-repeat}
+html.wg-light :is(.wg-sec-meta span, .wg-sec-acts a, .wg-count){background:rgba(var(--shade-rgb), .07)}
+html.wg-light .menu ul{box-shadow:0 14px 32px rgba(var(--shade-rgb), .2)}
+html.wg-light #topic td.al-has-pc{background:linear-gradient(180deg, color-mix(in srgb, var(--vc) 12%, var(--panel2)), var(--head) 320px)!important}
+html.wg-light .al-crest{background:linear-gradient(180deg, var(--panel), var(--panel3))}
+html.wg-light .box_online .u_status{background:#DCE7D5; color:#2E5A35}
+html.wg-light .menu li.wg-mi-out{border-top-color:var(--line)}
+html.wg-light .al-bar i{background:var(--line)}
+html.wg-light .al-ci-pic{background:var(--panel3)}
+/* v19: calendario, filtri Tutte / Le mie / Tocca a me / Concluse */
+.av-cal-fl{flex-wrap:wrap; max-width:100%}
+.av-cal-g.is-done{--st:var(--line3)}
+.av-cal-g.is-done .av-cal-due{color:var(--muted)}
+.av-cal-g.is-done .av-cal-g-ti{color:var(--soft)}

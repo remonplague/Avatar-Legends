@@ -100,5 +100,10 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   giocate sotto; i ritratti sono in ordine di turno. Anche ritratti e nomi dei
   personaggi si leggono dall'API (le schede non ricevono visite). Utenti collegati
   rifatto: una scheda per persona con ritratto, personaggio, dove si trova e da quanto.
+- **v19**: tema chiaro sistemato (testata con il sole al posto dei palazzi scuri,
+  niente ombre nere doppie su titoli e profili, testate delle sezioni chiare, righe e
+  percorso piu' leggeri). Calendario con quattro filtri: Tutte, Le mie, Tocca a me,
+  Concluse (sezione Giocate concluse e discussioni chiuse). Utenti collegati: schede
+  allineate correttamente.
 
 Codice di Skylark. Tutti i diritti riservati.

@@ -2150,3 +2150,8 @@ html body .wg-topbar ul.right>li.av-m.av-m-ff{order:4!important}
 html body .wg-ava img, html body .al-on img, html body .al-ci-pic img, html body .wg-card .wg-ava img{filter:none!important}
 /* v9: separatori della barra in alto tutti alti quanto le icone */
 html body .wg-topbar ul.left>li.al-tt-li, html body .wg-topbar ul.left>li:first-child, html body .wg-topbar ul.right>li.al-theme, html body .wg-topbar ul.right>li.av-m.av-m-users, html body .wg-topbar ul.right>li.wg-nav:nth-child(3){border-left:0!important; background-image:linear-gradient(var(--line2),var(--line2))!important; background-size:1px 26px!important; background-position:0 50%!important; background-repeat:no-repeat!important}
+
+/* v11: Utenti dentro il menu ForumFree; l'icona unica sta a sinistra della ricerca */
+html body .wg-topbar ul.right>li.av-m.av-m-users{display:none!important}
+html body .wg-topbar ul.right>li.av-m.av-m-ff:not(.av-x){order:5!important; margin-left:auto!important; margin-right:6px!important}
+html body .wg-topbar ul.right>li:has(>form.wg-fn-trigger):not(.av-x){margin-left:0!important}

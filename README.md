@@ -65,5 +65,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   separatori della barra in alto alti quanto le icone.
 - **v10**: l'etichetta di Notifiche resta anche quando ForumFree aggiorna il
   pulsante.
+- **v11**: il menu Utenti confluisce in quello di ForumFree (un'unica icona,
+  "Utenti e ForumFree") spostato a sinistra della ricerca; a sinistra restano
+  solo Manuale, Mappa e Tocca a te.
 
 Codice di Skylark. Tutti i diritti riservati.

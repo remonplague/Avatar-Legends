@@ -667,13 +667,13 @@ body.wg-has-rail{padding-left: 0; padding-bottom: 60px}
 .navsub .left a.wg-back:hover .wg-back-ico{color:var(--on-acc); background:var(--acc, var(--gold))}
 #msg .cp .info{padding: 14px 18px!important; border-radius: 10px; font-size: 13px; line-height: 1.6; color:var(--soft)!important; background:rgba(var(--acc-rgb), .07)!important; border: 1px solid rgba(var(--acc-rgb), .3)!important}
 #msg .cp .info b, #msg .cp .info strong{color:var(--gold-text)}
-#msg .cp ul.list>li.reserved>dl{margin: 12px 0 0; font: 700 11px var(--f-text); color:var(--dim)}
-#msg .cp ul.list>li.reserved>dl b, #msg .cp ul.list>li.reserved>dl strong{color:var(--text-strong)}
+#msg .cp ul.list>li.Item>dl{margin: 12px 0 0; font: 700 11px var(--f-text); color:var(--dim)}
+#msg .cp ul.list>li.Item>dl b, #msg .cp ul.list>li.Item>dl strong{color:var(--text-strong)}
 #msg .notification-link{display:none!important}
 #msg .cp .title.top{display:flex; justify-content:flex-end; align-items:center; padding: 10px 18px; background:var(--head); border-bottom: 1px solid var(--line2)}
 #msg .cp .title.top>.aa, #msg .cp .title.top>.bb, #msg .cp .title.top>.xx, #msg .cp .title.top>.yy, #msg .cp .title.top>.zz{display:none}
-#msg .cp .title.top>.reserved{display:flex; align-items:center; gap: 8px; float:none; width:auto; font: 900 9px var(--f-heavy); letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
-#msg .cp .title.top>.reserved::before{content:'Seleziona tutti'}
+#msg .cp .title.top>.Sub{display:flex; align-items:center; gap: 8px; float:none; width:auto; font: 900 9px var(--f-heavy); letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
+#msg .cp .title.top>.Sub::before{content:'Seleziona tutti'}
 #msg .cp input{width: 15px; height: 15px; accent-color:var(--gold)}
 #msg .cp ol.big_list{padding: 14px}
 #msg .cp ol.big_list>li.row-mp{display:grid; grid-template-columns: 48px minmax(0, 1fr) auto 24px; grid-template-areas:'ava title when chk' 'ava who when chk'; align-items:center; column-gap: 14px; row-gap: 3px; margin: 0 0 8px; padding: 12px 16px; border-radius: 12px; background:var(--panel2); border: 1px solid var(--line2); transition:border-color .2s, background .2s}
@@ -689,7 +689,7 @@ body.wg-has-rail{padding-left: 0; padding-bottom: 60px}
 #msg .cp li.row-mp>.xx{grid-area:who; font: 900 9px var(--f-heavy); letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
 #msg .cp li.row-mp>.xx::before{content:'Da '}
 #msg .cp li.row-mp>.zz{grid-area:when; font: 700 11px var(--f-text); white-space:nowrap; color:var(--dim)}
-#msg .cp li.row-mp>.reserved{grid-area:chk}
+#msg .cp li.row-mp>.Sub{grid-area:chk}
 #msg .cp ol.big_list>li.row-mp.on{background:linear-gradient(90deg, rgba(var(--acc-rgb), .1), var(--panel2) 45%); border-color:rgba(var(--acc-rgb), .45); box-shadow:inset 3px 0 0 var(--gold)}
 #msg .cp li.row-mp.on>.bb a{font-weight: 900}
 .forumfree-modal.blocker{background:rgba(var(--shade-rgb), .72)!important; backdrop-filter:blur(3px)}
@@ -2153,5 +2153,59 @@ html body .wg-topbar ul.left>li.al-tt-li, html body .wg-topbar ul.left>li:first-
 
 /* v11: Utenti dentro il menu ForumFree; l'icona unica sta a sinistra della ricerca */
 html body .wg-topbar ul.right>li.av-m.av-m-users{display:none!important}
-html body .wg-topbar ul.right>li.av-m.av-m-ff:not(.av-x){order:5!important; margin-left:auto!important; margin-right:6px!important}
+html body .wg-topbar ul.right>li.av-m.av-m-ff:not(.av-x){order:5!important; margin-left:0!important; margin-right:0!important}
 html body .wg-topbar ul.right>li:has(>form.wg-fn-trigger):not(.av-x){margin-left:0!important}
+
+/* v12: barra in alto. Lo spazio vuoto sta dopo Tocca a te; a destra, in fila, stella, "+" (crea forum) e ricerca */
+html body .wg-topbar ul.left>li.al-tt-li:not(.av-x){margin-right:auto!important}
+html body .wg-topbar ul.right>li.av-m-x:not(.av-x){order:5!important; margin:0!important; padding:0!important; border:0!important; background-image:none!important}
+html body .wg-topbar ul.right>li:has(>form.wg-fn-trigger):not(.av-x){margin-left:6px!important}
+
+/* v12: residui di ForumFree */
+:is(#forum, #search) .wg-trow .bb img, :is(#forum, #search) .wg-trow .bb a[href*="getnewpost"]{display:none!important}
+input[type=checkbox], input[type=radio]{accent-color:var(--gold)}
+.right-top-icons img, .right-bottom-icons img{opacity:.55; filter:grayscale(1); transition:opacity .2s, filter .2s}
+.right-top-icons img:hover, .right-bottom-icons img:hover{opacity:1; filter:none}
+.mini_buttons a>img[src*="forumfree.net"]{display:none!important}
+li.visitatore .aa.thumbs a{display:grid!important; place-items:center; width:50px; height:50px; background:var(--panel3); border:1px solid var(--line2); border-radius:4px}
+li.visitatore .aa.thumbs a img{display:none!important}
+li.visitatore .aa.thumbs a::before{content:'\5BA2'; font:400 24px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif; color:var(--dim)}
+
+/* v12: pannelli di controllo (Messenger e impostazioni): campi e titoli di sezione */
+html body:is(#msg, #user) .cp :is(input[type=text], input[type=password], input[type=email], input[type=number], input:not([type]), select){box-sizing:border-box; min-height:36px; padding:7px 12px!important; background:var(--frame)!important; border:1px solid var(--line2)!important; border-radius:3px!important; box-shadow:none!important; outline:none; font:400 13.5px/1.4 var(--f-text)!important; color:var(--text)!important; transition:border-color .2s}
+html body:is(#msg, #user) .cp textarea{border:1px solid var(--line2)!important; border-radius:3px!important; outline:none; font:400 14.5px/1.7 var(--f-text)!important; color:var(--text)!important}
+html body:is(#msg, #user) .cp select{padding-right:28px!important; cursor:pointer}
+html body:is(#msg, #user) .cp input[type=text]{min-width:min(100%, 260px)}
+html body:is(#msg, #user) .cp :is(input, select, textarea):focus{border-color:var(--gold)!important}
+html body:is(#msg, #user) .cp h3.sunbar{display:flex!important; align-items:center; gap:12px; text-align:left!important; padding:18px 18px 10px!important}
+html body:is(#msg, #user) .cp h3.sunbar::after{content:''; flex:1; height:1px; background:linear-gradient(90deg, var(--line3), transparent)}
+
+/* v12: Messenger, elenco dei messaggi */
+html body#msg .cp li.mainbg{background:var(--panel)!important}
+html body#msg .cp ol.big_list{padding:0!important; margin:0!important}
+html body#msg .cp ol.big_list>li.row-mp{margin:0!important; border:0!important; border-bottom:1px solid var(--line)!important; border-radius:0!important; background:transparent!important; box-shadow:inset 3px 0 0 var(--line3)!important; transition:background-color .2s, box-shadow .2s}
+html body#msg .cp ol.big_list>li.row-mp:last-child{border-bottom:0!important}
+html body#msg .cp ol.big_list>li.row-mp:hover{background:var(--panel2)!important; box-shadow:inset 3px 0 0 var(--gold)!important}
+html body#msg .cp ol.big_list>li.row-mp:not(.off){background:linear-gradient(90deg, rgba(200,71,58,.1), transparent 45%)!important; box-shadow:inset 3px 0 0 var(--gold)!important}
+html body#msg .cp ol.big_list>li.row-mp:not(.off) .web a{font-weight:600; color:var(--text-strong)!important}
+html body#msg .cp ol.big_list>li.row-mp:not(.off) .web a::after{content:'nuovo'; display:inline-block; margin-left:10px; padding:2px 7px; border-radius:2px; background:var(--gold); font:600 8.5px/1.4 var(--f-text); letter-spacing:.16em; text-transform:uppercase; color:#FFF4EC; vertical-align:2px}
+html body#msg .cp ol.big_list>li.row-mp .yy.thumbs img{border-radius:4px}
+html body#msg .cp .title.top{padding:10px 22px!important; background:var(--head)!important}
+html body#msg .cp form .title.bottom{display:flex!important; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:8px 10px; padding:14px 18px!important; background:var(--head)!important; border:0!important; border-top:1px solid var(--line2)!important; font:500 9.5px/1.2 var(--f-text)!important; letter-spacing:.16em; text-transform:uppercase; color:var(--dim)!important}
+html body#msg .cp form .title.bottom input[type=submit]{margin:0!important; padding:9px 14px!important; background:transparent!important; border:1px solid var(--line3)!important; border-radius:3px!important; clip-path:none!important; box-shadow:none!important; font:600 9.5px/1 var(--f-text)!important; letter-spacing:.16em!important; text-transform:uppercase!important; color:var(--soft)!important; cursor:pointer; transition:border-color .2s, color .2s, background-color .2s}
+html body#msg .cp form .title.bottom input[type=submit]:hover{border-color:var(--gold)!important; color:var(--text-strong)!important}
+html body#msg .cp form .title.bottom input[name=delete]{border-color:rgba(200,71,58,.55)!important; color:var(--gold-text)!important}
+html body#msg .cp form .title.bottom input[name=delete]:hover{background:var(--gold)!important; color:#FFF4EC!important}
+html body#msg .cp form .title.bottom select{min-height:32px; padding:5px 26px 5px 10px!important; font-size:12px!important; letter-spacing:0; text-transform:none}
+
+html body#msg .cp .title.top>.Sub{width:auto!important; white-space:nowrap}
+html body:is(#msg, #user) .cp input[type=checkbox], html body#forum .big_list .zz input[type=checkbox]{-webkit-appearance:none; appearance:none; display:inline-grid; place-content:center; width:15px; height:15px; margin:0; vertical-align:middle; background:var(--frame); border:1px solid var(--line3); border-radius:2px; cursor:pointer; transition:background-color .2s, border-color .2s}
+html body:is(#msg, #user) .cp input[type=checkbox]:hover, html body#forum .big_list .zz input[type=checkbox]:hover{border-color:var(--gold)}
+html body:is(#msg, #user) .cp input[type=checkbox]:checked, html body#forum .big_list .zz input[type=checkbox]:checked{background:var(--gold); border-color:var(--gold)}
+html body:is(#msg, #user) .cp input[type=checkbox]:checked::before, html body#forum .big_list .zz input[type=checkbox]:checked::before{content:''; width:7px; height:3px; margin-top:-2px; border:2px solid #FFF4EC; border-top:0; border-right:0; transform:rotate(-45deg)}
+
+/* v12: Messenger, lettura di un messaggio */
+html body#msg .mback .mtitle{text-shadow:none!important}
+html body#msg.code-03 .mback .mback_center::before{content:'Messaggio privato'; display:block; margin:0 0 6px; font:500 9.5px/1 var(--f-text); letter-spacing:.3em; text-transform:uppercase; color:var(--gold-text)}
+html body#msg li.post .nick a{color:var(--text-strong)!important; font-size:19px!important}
+html body#msg li.post table.color td{font:400 15px/1.75 var(--f-text)!important; color:var(--text)!important}

@@ -68,5 +68,10 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v11**: il menu Utenti confluisce in quello di ForumFree (un'unica icona,
   "Utenti e ForumFree") spostato a sinistra della ricerca; a sinistra restano
   solo Manuale, Mappa e Tocca a te.
+- **v12**: l'icona "+" (crea forum) va accanto alla stella; Messenger rifatto
+  (elenco continuo con i non letti in evidenza, barra azioni, "Seleziona tutti",
+  titoli di sezione, campi e caselle nello stile della grafica, lettura del
+  messaggio piu' sobria); tolti residui di ForumFree (icona "new" nelle liste,
+  icona della busta, avatar grigio dei visitatori, icone colorate degli upload).
 
 Codice di Skylark. Tutti i diritti riservati.

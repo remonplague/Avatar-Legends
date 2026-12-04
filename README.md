@@ -105,5 +105,7 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   percorso piu' leggeri). Calendario con quattro filtri: Tutte, Le mie, Tocca a me,
   Concluse (sezione Giocate concluse e discussioni chiuse). Utenti collegati: schede
   allineate correttamente.
+- **Colori e stili** (base di emergenza, 4/12): pagina di errore rifatta ("Strada sbarrata",
+  sole con il sigillo, testo in italiano, skyline in fondo) e icone della barra corrette.
 
 Codice di Skylark. Tutti i diritti riservati.

@@ -525,7 +525,11 @@ c.innerHTML=(mid?'<a class="av-on-pic" href="'+esc(nick.getAttribute('href')||'#
 li.classList.add('av-on-li');li.insertBefore(c,li.firstChild);
 if(mid&&W.getChar)Promise.resolve(W.getChar(mid)).then(function(ch){ch=ch||{};if(ch.nome&&ch.nome!==name){var n=one('.av-on-name',c);n.textContent=ch.nome;one('.av-on-pl',c).textContent='Interpretato da '+name;}if(ch.ritratto){var p=one('.av-on-pic',c);p.innerHTML='<img src="'+esc(ch.ritratto)+'" alt="" loading="lazy">';}}).catch(function(){});});
 var bar=one('.online .title.bottom')||one('.title.bottom');var head=d.createElement('div');head.className='av-on-head';head.innerHTML='<p class="av-on-count"><b>'+nu+'</b> '+(nu===1?'utente':'utenti')+(ng?' · <b>'+ng+'</b> '+(ng===1?'visitatore':'visitatori'):'')+'</p>';if(bar)head.appendChild(bar);list.parentNode.insertBefore(head,list);}
-function boot(){[cats,cards,page,themeBtn,menus,tips,msgView,onlineView].forEach(function(fn){W.safe(fn);});setTimeout(function(){W.safe(cats);W.safe(cards);W.safe(themeBtn);},800);setTimeout(function(){W.safe(themeBtn);W.safe(menus);},2000);}
+/* gruppi di sezioni in homepage: quando si chiudono e riaprono, ForumFree riscrive la classe del gruppo
+   (solo "skin_tbl box_minus/box_plus") e la grafica si perde; qui le nostre classi vengono rimesse subito */
+function keepCats(){if(!window.MutationObserver)return;var skip={skin_tbl:1,box_minus:1,box_plus:1,nascosta:1};var mo=new MutationObserver(function(ms){ms.forEach(function(m){var el=m.target,miss=String(m.oldValue||'').split(/\s+/).filter(function(c){return c&&!skip[c]&&!el.classList.contains(c);});if(miss.length)el.classList.add.apply(el.classList,miss);});});
+all('ul.board>li.skin_tbl[id]').forEach(function(li){if(li.getAttribute('data-avkeep'))return;li.setAttribute('data-avkeep','1');mo.observe(li,{attributes:true,attributeFilter:['class'],attributeOldValue:true});});}
+function boot(){[keepCats,cats,cards,page,themeBtn,menus,tips,msgView,onlineView].forEach(function(fn){W.safe(fn);});setTimeout(function(){W.safe(cats);W.safe(cards);W.safe(themeBtn);},800);setTimeout(function(){W.safe(themeBtn);W.safe(menus);},2000);}
 (W.after=W.after||[]).push(boot);}
 if(window.WG&&window.WG.ready){run(window.WG);(window.WG.after||[]).forEach(function(fn){if(fn.name==='boot')window.WG.safe(fn);});}
 else(window.WG_PLUGINS=window.WG_PLUGINS||[]).push(run);})();

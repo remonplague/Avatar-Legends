@@ -38,5 +38,11 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v3**: ritocchi alla scheda (equilibrio a tutta larghezza, numeri piu'
   leggibili, ritratto mancante, connessioni una per riga); nessun minimo di
   caratteri nella risposta rapida.
+- **v4**: scheda allineata al manuale di Avatar Legends (statistiche con le
+  mosse collegate, equilibrio e centro, crescita, storia a domande, tecniche
+  con livello, connessioni); fatica, condizioni ed equilibrio del momento si
+  scrivono in fondo ai post di gioco; ritratto della stessa misura ovunque;
+  testo delle giocate in stile narrativo; barra in alto a gruppi con menu a
+  comparsa; nuova intestazione e barra degli strumenti nelle discussioni.
 
 Codice di Skylark. Tutti i diritti riservati.

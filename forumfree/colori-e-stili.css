@@ -1,3 +1,4 @@
+/* Nota: ForumFree rinomina alcune classi (quelle con l'iniziale maiuscola) in Colori e stili, quindi qui si usano selettori senza quelle classi. */
 /* Avatar Legends: la grafica completa arriva da GitHub (al.css). Questa e' la base di emergenza: vale solo quando quei file non arrivano (html senza .al-on) e nelle pagine di errore, dove ForumFree non carica i riquadri HTML. */
 @font-face{font-family:'AL Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK.woff2) format('woff2')}
 @font-face{font-family:'AL Jost';font-style:normal;font-weight:300 700;font-display:swap;src:url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4g.woff2) format('woff2')}
@@ -9,9 +10,9 @@ html body {font: 14px/1.6 var(--f-text); color:var(--text); background:var(--pag
 /* ---------- base di emergenza ---------- */
 html:not(.al-on) body{font:400 14px/1.6 'AL Jost','Segoe UI',Arial,sans-serif; color:#E2DBCF; background:#0C0B0A radial-gradient(ellipse 70% 360px at 50% 0, rgba(200,71,58,.13), transparent 70%) no-repeat}
 html:not(.al-on) ::selection{background:rgba(200,71,58,.3)}
-html:not(.al-on) .Fixed{background:#0E0D0C!important; border-bottom:1px solid #2E2A27; box-shadow:0 1px 0 rgba(200,71,58,.55), 0 8px 22px rgba(0,0,0,.35)}
+html:not(.al-on) body>div:has(>.menuwrap){background:#0E0D0C!important; border-bottom:1px solid #2E2A27; box-shadow:0 1px 0 rgba(200,71,58,.55), 0 8px 22px rgba(0,0,0,.35)}
 html:not(.al-on) .menuwrap{background:none!important; border:0!important; box-shadow:none!important}
-html:not(.al-on) .Fixed, html:not(.al-on) .menuwrap.Ghost{padding-top:7px!important; padding-bottom:7px!important}
+html:not(.al-on) body>div:has(>.menuwrap), html:not(.al-on) body>.menuwrap{padding-top:7px!important; padding-bottom:7px!important}
 html:not(.al-on) .menuwrap li>a, html:not(.al-on) .menuwrap li>a span{font:500 10px/1 'AL Jost','Segoe UI',sans-serif!important; letter-spacing:.16em!important; text-transform:uppercase; color:#CEC6B8!important; text-decoration:none!important}
 html:not(.al-on) .menuwrap li>a{padding-left:10px!important; padding-right:10px!important}
 html:not(.al-on) .menuwrap li>a:hover, html:not(.al-on) .menuwrap li>a:hover span{color:#E4705F!important}
@@ -25,7 +26,7 @@ html:not(.al-on) .container a{color:#E4705F}
 html:not(.al-on) .container a:hover{color:#F6F0E6}
 html:not(.al-on) .container>.header{margin:0 0 16px; padding:40px 20px 36px; text-align:center; background:linear-gradient(180deg, #171413, #0E0D0C) !important; border-bottom:1px solid #2E2A27}
 html:not(.al-on) .container>h1.header{padding:58px 20px 50px}
-html:not(.al-on) .container>.header::before{content:'Republic City \00B7  Era di Korra'; display:block; margin:0 0 14px; font:500 10px/1 'AL Jost',sans-serif; letter-spacing:.34em; text-transform:uppercase; color:#E4705F}
+html:not(.al-on) .container>.header::before{content:'Republic City \0000B7\000020Era di Korra'; display:block; margin:0 0 14px; font:500 10px/1 'AL Jost',sans-serif; letter-spacing:.34em; text-transform:uppercase; color:#E4705F}
 html:not(.al-on) .container>.header::after{content:''; display:block; width:120px; height:1px; margin:18px auto 0; background:linear-gradient(90deg, transparent, #C8473A, transparent)}
 html:not(.al-on) .container>.header a, html:not(.al-on) .container>.header span{background:none!important; font:400 40px/1.1 'AL Marcellus',Georgia,serif!important; letter-spacing:.12em; text-transform:uppercase; color:#F6F0E6!important; text-decoration:none!important}
 html:not(.al-on) .container>h1.header a, html:not(.al-on) .container>h1.header span{font-size:46px!important}
@@ -75,10 +76,10 @@ html:not(.al-on) body.error .msg .mback_center{padding:30px 24px 8px!important; 
 html:not(.al-on) body.error .msg .mback_center::before{content:'\8FF7'; display:block; width:58px; height:58px; margin:0 auto 18px; border-radius:6px; background:#C8473A; box-shadow:inset 0 0 0 2px rgba(255,255,255,.18), 0 8px 20px rgba(200,71,58,.35); font:400 33px/58px 'Ma Shan Zheng','KaiTi','STKaiti','BiauKai',serif; color:#FFF4EC; transform:rotate(-4deg)}
 html:not(.al-on) body.error .msg .mainbg{position:relative; z-index:1; padding:4px 36px 6px}
 html:not(.al-on) body.error .msg ul.list{margin:0; padding:0; list-style:none}
-html:not(.al-on) body.error .msg li.Item{padding:0; background:none!important; border:0!important; text-align:center; font:400 17px/1.7 'AL Cormorant',Georgia,serif; color:#CEC6B8}
-html:not(.al-on) body.error .msg li.Item b{font-weight:600; color:#F6F0E6}
-html:not(.al-on) body.error .msg li.Item ul{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:12px 0 4px; padding:0; list-style:none}
-html:not(.al-on) body.error .msg li.Item ul a, html:not(.al-on) body.error .msg li.Item ul a b{display:inline-block; padding:8px 13px; border:1px solid #433C37; font:500 9.5px/1.2 'AL Jost',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#CEC6B8!important; text-decoration:none!important}
-html:not(.al-on) body.error .msg li.Item ul a b{padding:0; border:0}
-html:not(.al-on) body.error .msg li.Item ul a:hover{border-color:#C8473A; color:#F6F0E6!important}
+html:not(.al-on) body.error .msg ul.list>li{padding:0; background:none!important; border:0!important; text-align:center; font:400 17px/1.7 'AL Cormorant',Georgia,serif; color:#CEC6B8}
+html:not(.al-on) body.error .msg ul.list>li b{font-weight:600; color:#F6F0E6}
+html:not(.al-on) body.error .msg ul.list>li ul{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:12px 0 4px; padding:0; list-style:none}
+html:not(.al-on) body.error .msg ul.list>li ul a, html:not(.al-on) body.error .msg ul.list>li ul a b{display:inline-block; padding:8px 13px; border:1px solid #433C37; font:500 9.5px/1.2 'AL Jost',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#CEC6B8!important; text-decoration:none!important}
+html:not(.al-on) body.error .msg ul.list>li ul a b{padding:0; border:0}
+html:not(.al-on) body.error .msg ul.list>li ul a:hover{border-color:#C8473A; color:#F6F0E6!important}
 html:not(.al-on) body.error .msg .darkbar{padding:14px 0 32px!important; background:none!important; border:0!important; text-align:center}

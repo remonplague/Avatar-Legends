@@ -59,5 +59,9 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   scheda (campo `Moodboard:`), icona "modificato" accanto al conteggio dei
   caratteri al posto della scritta di ForumFree. Base di emergenza: pagina di
   errore piu' compatta e barra in alto con i sigilli.
+- **v9**: ritratti sempre a colori anche negli elenchi della homepage; niente
+  etichetta al passaggio del mouse su Manuale, Mappa e Tocca a te; etichette
+  tutte alla stessa distanza dalle icone, etichetta anche per Notifiche;
+  separatori della barra in alto alti quanto le icone.
 
 Codice di Skylark. Tutti i diritti riservati.

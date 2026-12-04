@@ -33,9 +33,13 @@ html:not(.av-skin) .menuwrap>ul.left>li:nth-child(3)>a::before{content:'\8BDD'}
 html:not(.av-skin) .menuwrap>ul.left>li:nth-child(4)>a::before{content:'\544A'}
 html:not(.av-skin) .menuwrap>ul.left>li:nth-child(5)>a::before{content:'\7BA1'}
 html:not(.av-skin) .menuwrap>ul.left>li:nth-child(6)>a::before{content:'\5B88'}
-html:not(.av-skin) .menuwrap>ul.right>li.menu:first-child>a::before{content:'\95E8'}
+html:not(.av-skin) .menuwrap>ul.right>li.menu:has(+li.rss)>a::before{content:'\95E8'}
 html:not(.av-skin) .menuwrap>ul.right>li.rss>a::before{content:'\8BAF'}
-html:not(.av-skin) .menuwrap>ul.right>li:nth-child(3)>a::before{content:'\6C11'}
+html:not(.av-skin) .menuwrap>ul.right>li.rss+li.menu>a::before{content:'\6C11'}
+html:not(.av-skin) .menuwrap>ul.right>li:not(.menu)>a{position:relative; display:grid!important; place-items:center; width:34px; height:34px; padding:0!important; border:1px solid #2E2A27; border-radius:5px; background:#191715; font-size:0!important; color:transparent!important; text-decoration:none!important}
+html:not(.av-skin) .menuwrap>ul.right>li:not(.menu)>a::before{content:'+'; font:300 21px/1 'AL Jost',sans-serif; color:#CEC6B8}
+html:not(.av-skin) .menuwrap>ul.right>li:not(.menu)>a:hover{border-color:#C8473A}
+html:not(.av-skin) .menuwrap>ul.right>li:empty{display:none}
 html:not(.av-skin) .menuwrap>ul.right>li.help>a::before{content:'\52A9'}
 html:not(.av-skin) .menuwrap li ul{background:#151312!important; border:1px solid #433C37!important; box-shadow:0 16px 34px rgba(0,0,0,.55)!important}
 html:not(.av-skin) .menuwrap li ul a, html:not(.av-skin) .menuwrap li ul a span{display:block; padding:7px 12px!important; font:400 13px/1.3 'AL Jost','Segoe UI',sans-serif!important; letter-spacing:.02em!important; text-transform:none!important; color:#E2DBCF!important; text-decoration:none!important}
@@ -86,23 +90,39 @@ html:not(.av-skin) .container input[type=text], html:not(.av-skin) .container in
 html:not(.av-skin) .container input.forminput, html:not(.av-skin) .container input[type=submit], html:not(.av-skin) .container input[type=button], html:not(.av-skin) .container button{padding:10px 20px; border:0; border-radius:0; background:#C8473A; color:#FFF4EC; font:600 10px/1 'AL Jost',sans-serif; letter-spacing:.18em; text-transform:uppercase; cursor:pointer; clip-path:polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px)}
 html:not(.av-skin) .container input.forminput:hover, html:not(.av-skin) .container input[type=submit]:hover{filter:brightness(1.12)}
 
-/* ---------- pagine di errore ---------- */
-html:not(.av-skin) body.error .container>.header{padding:28px 20px 24px!important; margin-bottom:0}
-html:not(.av-skin) body.error .container>.header a, html:not(.av-skin) body.error .container>.header span{font-size:32px!important}
+/* ---------- pagine di errore (ForumFree qui non carica i riquadri HTML: vale solo questo foglio) ---------- */
+html:not(.av-skin) body.error .container{position:relative; margin-top:57px!important; min-height:calc(100vh - 57px); padding-bottom:150px; box-sizing:border-box; background:#100F0E radial-gradient(ellipse 60% 420px at 50% 210px, rgba(200,71,58,.16), transparent 70%) no-repeat}
+html:not(.av-skin) body.error .container::after{content:''; position:absolute; left:0; right:0; bottom:0; height:120px; pointer-events:none; opacity:.9; background:linear-gradient(#0A0908,#0A0908) 0 100%/100% 26px no-repeat, linear-gradient(#0A0908,#0A0908) 3% 100%/5% 70px no-repeat, linear-gradient(#0A0908,#0A0908) 9% 100%/4% 98px no-repeat, linear-gradient(#0A0908,#0A0908) 14% 100%/6% 56px no-repeat, linear-gradient(#0A0908,#0A0908) 21% 100%/3% 112px no-repeat, linear-gradient(#0A0908,#0A0908) 26% 100%/7% 78px no-repeat, linear-gradient(#0A0908,#0A0908) 34% 100%/4% 60px no-repeat, linear-gradient(#0A0908,#0A0908) 40% 100%/5% 92px no-repeat, linear-gradient(#0A0908,#0A0908) 47% 100%/3% 120px no-repeat, linear-gradient(#0A0908,#0A0908) 52% 100%/6% 84px no-repeat, linear-gradient(#0A0908,#0A0908) 60% 100%/4% 64px no-repeat, linear-gradient(#0A0908,#0A0908) 66% 100%/5% 104px no-repeat, linear-gradient(#0A0908,#0A0908) 73% 100%/6% 72px no-repeat, linear-gradient(#0A0908,#0A0908) 80% 100%/3% 96px no-repeat, linear-gradient(#0A0908,#0A0908) 86% 100%/6% 58px no-repeat, linear-gradient(#0A0908,#0A0908) 93% 100%/4% 88px no-repeat, linear-gradient(#0A0908,#0A0908) 99% 100%/5% 66px no-repeat, linear-gradient(180deg, transparent, rgba(200,71,58,.10)) 0 100%/100% 120px no-repeat}
+html:not(.av-skin) body.error .container>.header{padding:26px 20px 18px!important; margin:0; background:none!important; border:0}
+html:not(.av-skin) body.error .container>.header a, html:not(.av-skin) body.error .container>.header span{font-size:26px!important}
+html:not(.av-skin) body.error .container>.header::before{margin-bottom:10px}
 html:not(.av-skin) body.error .container>.header::after{margin-top:12px}
-html:not(.av-skin) body.error .msg{max-width:680px; margin:20px auto 24px; padding:0 16px}
-html:not(.av-skin) body.error .msg .skin_tbl{position:relative; margin:0; overflow:hidden; background:#151312; border:1px solid #433C37; box-shadow:0 30px 70px rgba(0,0,0,.45); clip-path:polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px)}
-html:not(.av-skin) body.error .msg .skin_tbl::before{content:''; display:block; height:5px; background:linear-gradient(90deg, transparent, #C8473A 14%, #C8473A 86%, transparent)}
-html:not(.av-skin) body.error .msg .skin_tbl::after{content:'\8FF7'; position:absolute; right:-18px; bottom:-60px; font:400 190px/1 'Ma Shan Zheng','KaiTi','STKaiti','BiauKai',serif; color:rgba(255,255,255,.035); pointer-events:none}
-html:not(.av-skin) body.error .msg table.mback{background:radial-gradient(ellipse 60% 140% at 50% 0, rgba(200,71,58,.16), transparent 72%) !important}
-html:not(.av-skin) body.error .msg .mback_center{padding:20px 24px 2px!important; border:0; text-align:center; font:400 26px/1.2 'AL Marcellus',Georgia,serif; letter-spacing:.04em; color:#F6F0E6}
-html:not(.av-skin) body.error .msg .mback_center::before{content:'\8FF7'; display:block; width:44px; height:44px; margin:0 auto 10px; border-radius:6px; background:#C8473A; box-shadow:inset 0 0 0 2px rgba(255,255,255,.18), 0 8px 20px rgba(200,71,58,.35); font:400 25px/44px 'Ma Shan Zheng','KaiTi','STKaiti','BiauKai',serif; color:#FFF4EC; transform:rotate(-4deg)}
-html:not(.av-skin) body.error .msg .mainbg{position:relative; z-index:1; padding:0 30px 2px}
+html:not(.av-skin) body.error .msg{position:relative; z-index:1; max-width:700px; margin:6px auto 0; padding:0 16px; text-align:center}
+html:not(.av-skin) body.error .msg::before{content:'\008FF7'; position:relative; z-index:2; display:grid; place-items:center; width:118px; height:118px; margin:34px auto 44px; border-radius:50%; background:radial-gradient(circle at 50% 38%, #E3805C 0, #C8473A 42%, #8A2C22 78%, #4A1A14 100%); box-shadow:0 0 0 12px #100F0E, 0 0 0 13px rgba(200,71,58,.6), 0 0 0 26px #100F0E, 0 0 0 27px rgba(200,71,58,.32), 0 0 0 40px #100F0E, 0 0 0 41px rgba(200,71,58,.14), 0 24px 70px rgba(200,71,58,.3); font:400 58px/1 'Ma Shan Zheng','KaiTi','STKaiti','BiauKai',serif; color:#FFF1E4; text-shadow:0 2px 0 rgba(0,0,0,.25)}
+html:not(.av-skin) body.error .msg .skin_tbl{position:relative; margin:0; overflow:hidden; background:linear-gradient(180deg, #191715, #141211); border:1px solid #433C37; box-shadow:0 30px 70px rgba(0,0,0,.45); clip-path:polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px)}
+html:not(.av-skin) body.error .msg .skin_tbl::before{content:''; display:block; height:4px; background:linear-gradient(90deg, transparent, #C8473A 14%, #C8473A 86%, transparent)}
+html:not(.av-skin) body.error .msg .skin_tbl::after{content:'\008FF7'; position:absolute; right:-22px; bottom:-70px; font:400 210px/1 'Ma Shan Zheng','KaiTi','STKaiti','BiauKai',serif; color:rgba(255,255,255,.03); pointer-events:none}
+html:not(.av-skin) body.error .msg table.mback{background:none!important}
+html:not(.av-skin) body.error .msg .mback_center{padding:26px 28px 6px!important; border:0; text-align:center}
+html:not(.av-skin) body.error .msg .mback_center::before{content:none}
+html:not(.av-skin) body.error .msg .mtitle{font-size:0!important; line-height:0!important}
+html:not(.av-skin) body.error .msg .mtitle::before{content:'Messaggio del forum'; display:block; margin:0 0 12px; font:500 10px/1 'AL Jost',sans-serif; letter-spacing:.34em; text-transform:uppercase; color:#E4705F}
+html:not(.av-skin) body.error .msg .mtitle::after{content:'Strada sbarrata'; display:block; font:400 34px/1.15 'AL Marcellus',Georgia,serif; letter-spacing:.04em; color:#F6F0E6}
+html:not(.av-skin) body.error .msg .mainbg{position:relative; z-index:1; padding:0 34px 4px}
 html:not(.av-skin) body.error .msg ul.list{margin:0; padding:0; list-style:none}
-html:not(.av-skin) body.error .msg ul.list>li{padding:0; background:none!important; border:0!important; text-align:center; font:400 16px/1.5 'AL Cormorant',Georgia,serif; color:#CEC6B8}
-html:not(.av-skin) body.error .msg ul.list>li b{font-weight:600; color:#F6F0E6}
-html:not(.av-skin) body.error .msg ul.list>li ul{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:6px 0 2px; padding:0; list-style:none}
-html:not(.av-skin) body.error .msg ul.list>li ul a, html:not(.av-skin) body.error .msg ul.list>li ul a b{display:inline-block; padding:8px 13px; border:1px solid #433C37; font:500 9.5px/1.2 'AL Jost',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#CEC6B8!important; text-decoration:none!important}
+html:not(.av-skin) body.error .msg ul.list>li{padding:0; background:none!important; border:0!important; text-align:center; color:#CEC6B8}
+html:not(.av-skin) body.error .msg ul.list>li>br, html:not(.av-skin) body.error .msg ul.list .alert br{display:none}
+html:not(.av-skin) body.error .msg ul.list .alert{margin:0; padding:0; background:none!important; border:0!important; font-size:0!important}
+html:not(.av-skin) body.error .msg ul.list .alert::before{content:'Questa strada di Republic City non porta da nessuna parte: la pagina potrebbe essere stata spostata o cancellata, oppure non hai il permesso di vederla.'; display:block; max-width:500px; margin:14px auto 18px; font:italic 400 18px/1.55 'AL Cormorant',Georgia,serif; color:#CEC6B8}
+html:not(.av-skin) body.error .msg ul.list .alert b{display:inline-block; max-width:100%; padding:11px 18px; box-sizing:border-box; border:1px solid rgba(200,71,58,.4); border-left:3px solid #C8473A; background:rgba(200,71,58,.08); font:500 14px/1.5 'AL Jost',sans-serif; color:#F6F0E6}
+html:not(.av-skin) body.error .msg ul.list .alert b span{font:inherit}
+html:not(.av-skin) body.error .msg ul.list>li>div:not(.alert){margin:24px 0 0; padding:18px 0 0; border-top:1px solid #2E2A27}
+html:not(.av-skin) body.error .msg ul.list>li>div:not(.alert)>b{display:block; margin-bottom:10px; font:500 9.5px/1 'AL Jost',sans-serif; letter-spacing:.3em; text-transform:uppercase; color:#8A8276}
+html:not(.av-skin) body.error .msg ul.list>li ul{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:0; padding:0; list-style:none}
+html:not(.av-skin) body.error .msg ul.list>li ul li{margin:0; padding:0; list-style:none}
+html:not(.av-skin) body.error .msg ul.list>li ul a, html:not(.av-skin) body.error .msg ul.list>li ul a b{display:inline-block; padding:8px 13px; border:1px solid #433C37; font:500 9.5px/1.2 'AL Jost',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#CEC6B8!important; text-decoration:none!important; transition:border-color .2s, color .2s}
 html:not(.av-skin) body.error .msg ul.list>li ul a b{padding:0; border:0}
 html:not(.av-skin) body.error .msg ul.list>li ul a:hover{border-color:#C8473A; color:#F6F0E6!important}
-html:not(.av-skin) body.error .msg .darkbar{padding:8px 0 20px!important; background:none!important; border:0!important; text-align:center}
+html:not(.av-skin) body.error .msg .darkbar{padding:22px 0 26px!important; background:none!important; border:0!important; text-align:center}
+html:not(.av-skin) body.error .msg .darkbar input{padding:13px 28px!important; font-size:10.5px!important}
+@media (max-width: 600px){html:not(.av-skin) body.error .msg .mainbg{padding:0 18px 4px} html:not(.av-skin) body.error .msg .mtitle::after{font-size:27px} html:not(.av-skin) body.error .msg::before{width:96px; height:96px; font-size:46px}}

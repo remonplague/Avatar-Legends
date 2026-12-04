@@ -2082,3 +2082,13 @@ html.wg-light .av-pop-card{box-shadow:0 30px 70px rgba(70,52,24,.25)}
 /* ---------- homepage: registro della citta' su tre colonne piene ---------- */
 .al-registry .al-reg-grid{grid-template-columns:repeat(3, minmax(0, 1fr))!important}
 @media (max-width: 860px){.al-registry .al-reg-grid{grid-template-columns:1fr!important}}
+
+/* i div di ForumFree hanno margin:auto: nelle griglie li restringe */
+.av-st>div, .av-conns>div, .av-conn>div, .av-row2>*, .av-tech-grid>*, .al3-ab-grid>*, .av-ids>*, .av-traits>div, .av-bal>div, .av-pop-grid>*, .av-pop-h>div, .al-pc .av-st>div{margin-left:0!important; margin-right:0!important}
+@media screen and (min-width: 769px){
+html body .wg-topbar ul.right>li.av-m.av-m-users{order:3!important}
+html body .wg-topbar ul.right>li.av-m.av-m-ff{order:5!important}
+}
+.av-pop{text-align:left}
+.al3-ns>*{margin-left:0!important; margin-right:0!important}
+.al3-ns>.al3-tools-c{margin:0 auto!important}

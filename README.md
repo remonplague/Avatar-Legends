@@ -44,5 +44,6 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   scrivono in fondo ai post di gioco; ritratto della stessa misura ovunque;
   testo delle giocate in stile narrativo; barra in alto a gruppi con menu a
   comparsa; nuova intestazione e barra degli strumenti nelle discussioni.
+- **v5**: ritocchi a griglie della scheda, barra in alto e menu a comparsa.
 
 Codice di Skylark. Tutti i diritti riservati.

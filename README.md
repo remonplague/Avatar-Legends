@@ -88,5 +88,10 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   elenchi, nell'intestazione e nel percorso; il calendario si aggiorna ogni 2 minuti
   (piu' il pulsante Aggiorna) e legge il topic Assenze (t=81305950), ignorando il
   primo messaggio e quelli che non parlano di un'assenza.
+- **v17**: una sola icona, la clessidra, apre il calendario (resta il conteggio dei
+  tuoi turni; la barra Turno nelle discussioni non cambia). Il calendario non legge
+  piu' nulla da solo: si aggiorna solo con il pulsante Aggiorna (leggere le
+  discussioni conta come visita). Filtro Tutte / Tocca a me; ogni giocata compare una
+  sola volta; ordine dei turni con i nomi su ogni giocata.
 
 Codice di Skylark. Tutti i diritti riservati.

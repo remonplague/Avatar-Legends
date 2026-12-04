@@ -106,6 +106,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   Concluse (sezione Giocate concluse e discussioni chiuse). Utenti collegati: schede
   allineate correttamente.
 - **v20**: nel calendario le colonne scorrono quando le giocate non entrano nello schermo.
+- **v21**: le schede approvate si leggono sempre, anche se chi guarda non le ha mai aperte (prima
+  il personaggio di un altro giocatore poteva non comparire nei post); nomi e ritratti ricaricati una volta.
 - **Colori e stili** (base di emergenza, 4/12): pagina di errore rifatta ("Strada sbarrata",
   sole con il sigillo, testo in italiano, skyline in fondo) e icone della barra corrette.
 

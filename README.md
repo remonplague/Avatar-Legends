@@ -35,5 +35,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   addestramento, quattro statistiche, equilibrio tra i principi, fatica,
   condizioni, tecniche e mosse); nuova sezione Spirit Wilds; testata pronta
   per un'immagine.
+- **v3**: ritocchi alla scheda (equilibrio a tutta larghezza, numeri piu'
+  leggibili, ritratto mancante, connessioni una per riga); nessun minimo di
+  caratteri nella risposta rapida.
 
 Codice di Skylark. Tutti i diritti riservati.

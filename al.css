@@ -1654,7 +1654,7 @@ html.wg-light{
  --bg-pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23000000' stroke-opacity='.035'%3E%3Cpath d='M28 4 52 28 28 52 4 28Z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3C/g%3E%3C/svg%3E");
  color-scheme:light;
 }
-html{font-synthesis:none; scrollbar-color:var(--line3) var(--page)}
+html{font-synthesis:none; font-variant-numeric:lining-nums; scrollbar-color:var(--line3) var(--page)}
 html body{font: 400 14px/1.6 var(--f-text); color:var(--text); background:var(--page) var(--bg-pat) repeat fixed}
 ::selection{background:rgba(var(--acc-rgb),.3); color:var(--text-strong)}
 a{color:var(--gold-text)}
@@ -1925,3 +1925,13 @@ html.wg-light .al-gate{background:var(--page)}
  .av-statl{grid-template-columns:repeat(2, minmax(0, 1fr))}
  .av-sh-box+.av-sh-box{border-left:0}
 }
+
+.av-sh-state{display:block!important; text-align:left!important}
+.av-sh-state>*{width:100%}
+.av-bal-t{width:100%}
+.av-statl dt::after{content:none!important}
+.av-radar .al-rd-v{font:600 16px var(--f-text)!important}
+.av-statl dd, .av-fat b, .av-bal-p small{font-family:var(--f-text)!important; font-weight:600!important}
+.av-statl dd{font-size:18px}
+.al3-sh-pic:not(:has(img)){display:flex; align-items:center; justify-content:center}
+.al3-sh-pic:not(:has(img)) .al-crest{position:static!important; transform:scale(2)}

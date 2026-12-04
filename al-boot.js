@@ -15,7 +15,7 @@
     });
   } catch (e) {}
   /* segnale per la base di emergenza in "Colori e stili": la grafica completa e' arrivata */
-  document.documentElement.classList.add('al-on');
+  document.documentElement.classList.add('av-skin');
   /* tema: giorno o notte */
   try { if (localStorage.getItem('wg-theme') === 'light') document.documentElement.classList.add('wg-light'); } catch (e) {}
   /* ingresso riservato: chi non ha un account vede solo questa schermata */

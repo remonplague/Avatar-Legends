@@ -2209,3 +2209,38 @@ html body#msg .mback .mtitle{text-shadow:none!important}
 html body#msg.code-03 .mback .mback_center::before{content:'Messaggio privato'; display:block; margin:0 0 6px; font:500 9.5px/1 var(--f-text); letter-spacing:.3em; text-transform:uppercase; color:var(--gold-text)}
 html body#msg li.post .nick a{color:var(--text-strong)!important; font-size:19px!important}
 html body#msg li.post table.color td{font:400 15px/1.75 var(--f-text)!important; color:var(--text)!important}
+
+/* v13: Messenger, lettura di un messaggio come una lettera */
+html body#msg.code-03 .mback .mback_center{padding:22px 30px 20px!important}
+html body#msg.code-03 .mback .mtitle{padding:0!important; margin:0!important}
+html body#msg li.post.av-mv{margin:0!important; padding:0!important; overflow:hidden; background:var(--panel)!important; border:1px solid var(--line2)!important; border-radius:4px}
+html body#msg li.post.av-mv>table{display:block; width:100%}
+html body#msg li.post.av-mv>table>tbody{display:block}
+html body#msg li.post.av-mv>table>tbody>tr{display:block}
+html body#msg li.post.av-mv tr.title2.top, html body#msg li.post.av-mv tr.center>td.left, html body#msg li.post.av-mv tr.title2.bottom>td.left{display:none!important}
+html body#msg li.post.av-mv tr.center>td.right, html body#msg li.post.av-mv tr.title2.bottom>td.right{display:block; width:auto!important; padding:0!important; background:none!important; border:0!important}
+html body#msg li.post.av-mv table.color{display:block; width:100%!important; margin:0!important; background:none!important; border:0!important}
+html body#msg li.post.av-mv table.color>tbody, html body#msg li.post.av-mv table.color>tbody>tr{display:block}
+html body#msg li.post.av-mv table.color td:empty, html body#msg li.post.av-mv table.color tr:has(>td:only-child:empty){display:none!important}
+html body#msg li.post.av-mv table.color td{display:block; padding:28px 36px 32px!important; font:400 15px/1.8 var(--f-text)!important; color:var(--text)!important}
+html body#msg li.post.av-mv table.color td :is(.quote, .code){margin:6px 0 18px!important}
+html body#msg li.post.av-mv tr.title2.bottom>td.right{display:flex!important; align-items:center; justify-content:space-between; gap:10px; padding:12px 22px!important; border-top:1px solid var(--line)!important; background:var(--head)!important}
+html body#msg li.post.av-mv tr.title2.bottom .Break{display:none!important}
+html body#msg li.post.av-mv tr.title2.bottom .mini_buttons{float:none!important; display:flex; gap:6px; margin:0!important}
+.av-mv-head{display:flex; align-items:center; gap:16px; padding:16px 22px; background:linear-gradient(90deg, rgba(var(--acc-rgb),.09), transparent 55%), var(--panel2); border-bottom:1px solid var(--line2)}
+.av-mv-ava{flex:0 0 auto; display:grid; place-items:center; width:52px; height:52px; overflow:hidden; border-radius:50%; border:1px solid var(--gold); background:var(--panel3); font:400 22px/1 var(--f-display); color:var(--text-strong)!important; text-decoration:none!important}
+.av-mv-ava img{width:100%; height:100%; object-fit:cover; filter:none!important}
+.av-mv-who{flex:1 1 auto; min-width:0}
+.av-mv-who>a, .av-mv-who>b{display:block; font:400 20px/1.2 var(--f-display)!important; color:var(--text-strong)!important; text-decoration:none!important}
+.av-mv-who>a:hover{color:var(--gold-text)!important}
+.av-mv-who small{display:block; margin-top:4px; font:500 9.5px/1.4 var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
+.av-mv-who small.av-mv-k{margin:0 0 3px; color:var(--gold-text)}
+.av-mv-side{flex:0 0 auto; display:flex; flex-direction:column; align-items:flex-end; gap:8px}
+.av-mv-when{font:500 9.5px/1.4 var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.av-mv-side .mini_buttons{float:none!important; display:flex; gap:6px; margin:0!important}
+html body#msg .av-mv-head .av-mv-side .mini_buttons a:first-child{background:var(--gold)!important; border-color:var(--gold)!important; color:#FFF4EC!important}
+html body#msg .av-mv-head .av-mv-side .mini_buttons a:first-child:hover{filter:brightness(1.1)}
+@media (max-width:640px){.av-mv-head{flex-wrap:wrap} .av-mv-side{width:100%; flex-direction:row; justify-content:space-between; align-items:center} html body#msg li.post.av-mv table.color td{padding:20px 18px 24px!important}}
+
+/* v13: quando un menu a comparsa blocca lo scorrimento, lo spazio della barra resta e la pagina non si allarga */
+html{scrollbar-gutter:stable}

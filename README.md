@@ -73,5 +73,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   titoli di sezione, campi e caselle nello stile della grafica, lettura del
   messaggio piu' sobria); tolti residui di ForumFree (icona "new" nelle liste,
   icona della busta, avatar grigio dei visitatori, icone colorate degli upload).
+- **v13**: lettura dei messaggi privati come una lettera (mittente con avatar in
+  testa, data e Rispondi in evidenza, testo a tutta larghezza); la pagina non si
+  allarga piu' quando un menu a comparsa blocca lo scorrimento.
 
 Codice di Skylark. Tutti i diritti riservati.

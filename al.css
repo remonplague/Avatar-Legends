@@ -2110,3 +2110,38 @@ html body .wg-topbar ul.right>li.av-m.av-m-ff{order:5!important}
 @media screen and (min-width: 769px){
 html body .wg-topbar ul.right>li.av-m.av-m-users{margin-left:8px!important; padding-left:10px!important; border-left:1px solid var(--line2)}
 }
+
+/* ---------- suggerimenti al passaggio (come il pannello a destra) ---------- */
+.av-tip{position:fixed; z-index:2147483600; max-width:260px; padding:7px 11px 6px; border:1px solid var(--line3); border-radius:5px; background:var(--head); box-shadow:0 10px 24px rgba(var(--shade-rgb), .45); color:var(--text-strong); font:700 9px/1.35 var(--f-heavy); letter-spacing:.16em; text-transform:uppercase; text-align:center; pointer-events:none; opacity:0; transform:translateY(-3px); transition:opacity .14s, transform .14s}
+.av-tip.is-on{opacity:1; transform:none}
+.av-tip small{display:block; margin-top:4px; font:500 11px/1.3 var(--f-text); letter-spacing:.02em; text-transform:none; color:var(--muted)}
+
+/* ---------- barra in alto: Tocca a te accanto alle guide, poi Utenti e ForumFree ---------- */
+@media screen and (min-width: 769px){
+html body .wg-topbar ul.left>li.al-tt-li{order:2!important; margin-left:8px!important; padding-left:10px!important; border-left:1px solid var(--line2)}
+html body .wg-topbar ul.right>li.av-m.av-m-users{order:3!important}
+html body .wg-topbar ul.right>li.av-m.av-m-ff{order:4!important}
+}
+
+/* ---------- ricerca (Ctrl K): le righe a tutta larghezza ---------- */
+.wg-fn-box>div{margin-left:0!important; margin-right:0!important}
+
+/* ---------- giocate: niente rombo finale, nastri sopra e sotto ---------- */
+.al3-game .av-narr::after{content:none!important}
+.av-rib{display:flex; align-items:center; gap:12px}
+.av-rib-b{margin:22px 0 0; padding:10px 0 0; border-top:1px solid var(--line2); font:500 9.5px/1 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:var(--muted)}
+.av-rib-b>i{flex:1; height:1px; background:linear-gradient(90deg, color-mix(in srgb, var(--vc, var(--gold)) 55%, transparent), transparent 70%)}
+.av-rib-n{display:inline-flex; align-items:baseline; gap:5px; padding:5px 10px 4px; border:1px solid color-mix(in srgb, var(--vc, var(--gold)) 60%, var(--line3)); background:color-mix(in srgb, var(--vc, var(--gold)) 12%, transparent); color:var(--text-strong); font:600 12px/1 var(--f-text); letter-spacing:.06em}
+.av-rib-n small{font:500 8.5px/1 var(--f-text); letter-spacing:.2em; color:var(--muted)}
+.av-rib-p{display:inline-flex; align-items:center; gap:6px; color:var(--soft)}
+.av-rib-p .al3-i{width:13px; height:13px; color:var(--vc, var(--gold-text))}
+.av-rib-m{gap:4px; height:92px; margin:0 0 20px; overflow:hidden; border-bottom:2px solid var(--vc, var(--gold)); clip-path:polygon(0 0, 100% 0, 100% 100%, 0 100%)}
+.av-rib-m>span{flex:1 1 0; min-width:0; height:100%; overflow:hidden}
+.av-rib-m img{display:block; width:100%; height:100%; object-fit:cover; transition:transform .5s}
+.av-rib-m>span:hover img{transform:scale(1.06)}
+
+/* ---------- barra del post: icona "modificato" accanto ai caratteri ---------- */
+.al3-edited{display:inline-grid; place-items:center; width:26px; height:26px; color:var(--faint); cursor:default; outline:none}
+.al3-edited .al3-i{width:15px; height:15px}
+.al3-edited.is-on{color:var(--gold-text)}
+.al3-edited:focus-visible{box-shadow:0 0 0 1px var(--gold); border-radius:4px}

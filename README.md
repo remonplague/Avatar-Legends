@@ -50,5 +50,14 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   `html.al-on` che la grafica completa e' arrivata, cosi' la base di emergenza in
   "Colori e stili" (forumfree/colori-e-stili.css) si vede solo quando serve e
   nelle pagine di errore.
+- **v7**: il segnale di al-boot.js diventa `html.av-skin` (il vecchio nome si
+  scontrava con regole gia' esistenti e rendeva le immagini in bianco e nero).
+- **v8**: la ricerca rapida (Ctrl+K) torna a tutta larghezza; etichette al
+  passaggio del mouse nello stile della grafica; "Tocca a te" accanto a Manuale e
+  Mappa, in un gruppo a parte; nei post di gioco nastro in fondo con numero del
+  post e luogo (riga `Luogo:` facoltativa), striscia moodboard presa dalla
+  scheda (campo `Moodboard:`), icona "modificato" accanto al conteggio dei
+  caratteri al posto della scritta di ForumFree. Base di emergenza: pagina di
+  errore piu' compatta e barra in alto con i sigilli.
 
 Codice di Skylark. Tutti i diritti riservati.

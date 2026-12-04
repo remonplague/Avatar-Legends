@@ -82,5 +82,7 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   Ogni turno dura 7 giorni (turnDays); le assenze scritte nel topic indicato in
   absenceTopic fermano il conteggio. Gli eventi sono le giocate con il titolo che
   comincia per [Evento] (date facoltative nel titolo, es. "(12/12 - 20/12)").
+- **v15**: il calendario trova le giocate anche nelle sezioni protette (ForumFree
+  non ne mostra l'ultima data: si usa il numero di discussioni e risposte).
 
 Codice di Skylark. Tutti i diritti riservati.

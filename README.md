@@ -31,5 +31,9 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   di giornale e ottone; testata con lo skyline di Republic City; categorie con
   sigillo e titolo in filigrana; sezioni come "luoghi" con motivo, ultimo
   messaggio e fascia colorata; quadrante delle Quattro Nazioni in homepage.
+- **v2**: scheda del personaggio con il sistema di Avatar Legends (archetipo,
+  addestramento, quattro statistiche, equilibrio tra i principi, fatica,
+  condizioni, tecniche e mosse); nuova sezione Spirit Wilds; testata pronta
+  per un'immagine.
 
 Codice di Skylark. Tutti i diritti riservati.

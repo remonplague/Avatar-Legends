@@ -2092,3 +2092,21 @@ html body .wg-topbar ul.right>li.av-m.av-m-ff{order:5!important}
 .av-pop{text-align:left}
 .al3-ns>*{margin-left:0!important; margin-right:0!important}
 .al3-ns>.al3-tools-c{margin:0 auto!important}
+
+/* ---------- giocate: fatica e condizioni affiancate sotto l'equilibrio ---------- */
+.av-st2{display:grid; grid-template-columns:1fr 1fr; margin:12px 0 2px; border:1px solid var(--line2); background:rgba(var(--ink-rgb), .02)}
+.av-st2>div{display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; margin:0!important; padding:9px 6px 10px; text-align:center}
+.av-st2>div+div{border-left:1px solid var(--line2)}
+.av-st2 span{display:flex; align-items:baseline; justify-content:center; gap:5px; font:500 8.5px/1 var(--f-text); letter-spacing:.18em; text-transform:uppercase; color:var(--muted)}
+.av-st2 span b{font:600 11px/1 var(--f-text); letter-spacing:0; color:var(--text-strong)}
+.av-st2 em{display:flex; justify-content:center; gap:3px; font-style:normal}
+.av-st2 em i{width:11px; height:11px; border:1px solid var(--line3); transform:rotate(45deg) scale(.8)}
+.av-st2 em i.on{background:var(--red); border-color:var(--red)}
+.av-st2 p{display:flex; flex-wrap:wrap; justify-content:center; gap:4px; margin:0}
+.av-st2 p i{padding:3px 6px; border:1px solid var(--red); background:color-mix(in srgb, var(--red) 16%, transparent); font:500 8px/1 var(--f-text); font-style:normal; letter-spacing:.1em; text-transform:uppercase; color:var(--text-strong)}
+.av-st2 p i.av-none{border-color:var(--line2); background:none; color:var(--faint)}
+
+/* barra in alto: il gruppo comunita' ora comincia da Utenti */
+@media screen and (min-width: 769px){
+html body .wg-topbar ul.right>li.av-m.av-m-users{margin-left:8px!important; padding-left:10px!important; border-left:1px solid var(--line2)}
+}

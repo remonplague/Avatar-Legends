@@ -45,5 +45,10 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   testo delle giocate in stile narrativo; barra in alto a gruppi con menu a
   comparsa; nuova intestazione e barra degli strumenti nelle discussioni.
 - **v5**: ritocchi a griglie della scheda, barra in alto e menu a comparsa.
+- **v6**: fatica e condizioni affiancate nei post di gioco; Discussioni attive e
+  Chi e' online dentro i menu Discussioni e Utenti; al-boot.js segnala con
+  `html.al-on` che la grafica completa e' arrivata, cosi' la base di emergenza in
+  "Colori e stili" (forumfree/colori-e-stili.css) si vede solo quando serve e
+  nelle pagine di errore.
 
 Codice di Skylark. Tutti i diritti riservati.
